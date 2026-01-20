@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Uj7zvj4UCiM=",
+  "success": true,
+  "projectFilePath": "E:\\source\\repos\\C-Sharp-Practice-L5-non-Primative-Data-Types-main\\C-Sharp-Practice-L5-non-Primative-Data-Types-main\\Non-Primitive Data Types_Q1_Lists\\Non-Primitive Data Types_Q1_Lists\\Non-Primitive Data Types_Q1_Lists.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\khanh\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
